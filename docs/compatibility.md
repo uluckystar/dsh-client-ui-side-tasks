@@ -55,3 +55,10 @@ An additional non-skipping build gate rebuilds the full source in two independen
 temporary directories and compares every bundle, declaration and map byte hash.
 CSS virtual module ids are project-relative and export keys are sorted, avoiding
 build-root leakage and nondeterministic class-map enumeration.
+
+## rc.11 / npm distribution (2026-12)
+
+- Package name is now `mydsh-dsh-side-tasks` on npm; the GitHub repository name stays `uluckystar/dsh-client-ui-side-tasks`. Bundle patch and browser loader id were renamed together.
+- DSH peer ranges are `^0.1.0-rc.7`, so rc.7 and rc.8 hosts both resolve; this is a declared range, not a runtime guarantee for rc.8.
+- Clean-profile check: a fresh `DSH_HOME` with `dsh plugin --profile probe add mydsh-dsh-side-tasks`, `--dump-config` resolving the `mydsh-side-tasks` row, and a web boot returning HTTP 200 on DSH 0.1.0-rc.7.
+- Older rc.7 evidence above remains the source-level record for the guarded lifecycle. This package still does not claim a durable delete contract beyond what the host exposes.

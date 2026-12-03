@@ -1,7 +1,7 @@
 {
   "name": "mydsh-dsh-side-tasks",
   "description": "MyDSH 侧边任务插件：按主会话管理 fork 子会话与临时任务。",
-  "version": "0.1.0-rc.11",
+  "version": "0.1.0-rc.12",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
