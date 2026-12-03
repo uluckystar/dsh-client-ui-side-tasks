@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-side-tasks
+# mydsh-dsh-side-tasks
 
 [English](README.md) | 中文
 
@@ -35,12 +35,16 @@ controller 持有 `createSnapshotStore` 实例、对话源、按会话的 localS
 仓库自带预构建产物（`lib/`），普通用户两步安装，无需任何构建工具链：
 
 ```sh
+# 从 npm 安装（推荐）
+dsh plugin --profile web add mydsh-dsh-side-tasks
+
+# 或使用本地 checkout
 git clone https://github.com/uluckystar/dsh-client-ui-side-tasks
 dsh plugin --profile web add ./dsh-client-ui-side-tasks   # 或你的当前 profile
 # 重启 profile 使 bundle 元数据生效
 ```
 
-**独立挂载（MyDSH rc.6）**：安装包包含 `dsh.bundle` 补丁，挂载无业务逻辑的 host 入口后，DSH 才能发现浏览器模块。仅安装为普通依赖不代表功能已激活。重启后应确认浏览器加载了 `@deepseek-ai/dsh-client-ui-side-tasks/client.js`，并在会话标题处看到侧边任务入口。若当前 DSH 已自带该界面，应先移除另一处注册，避免重复挂载。
+**独立挂载（MyDSH rc.6）**：安装包包含 `dsh.bundle` 补丁，挂载无业务逻辑的 host 入口后，DSH 才能发现浏览器模块。仅安装为普通依赖不代表功能已激活。重启后应确认浏览器加载了 `mydsh-dsh-side-tasks/client.js`，并在会话标题处看到侧边任务入口。若当前 DSH 已自带该界面，应先移除另一处注册，避免重复挂载。
 
 **依赖说明**：需要当前 DSH 实际提供 `session.delete` 与 `session.history`；不能只凭仓库日期或版本标签判断。缺少这些能力时，历史显示和完整删除不可用。当前测试固定 DSH 源码提交为 `99f6f02fecdb7dff40c3fbc9470f5907c29f74ca`，不保证任意其他版本兼容。
 

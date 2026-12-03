@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-client-ui-side-tasks
+# mydsh-dsh-side-tasks
 
 English | [中文](README.zh.md)
 
@@ -41,6 +41,10 @@ The repository ships prebuilt bundles (`lib/`), so a normal user installs
 in two steps — no build toolchain needed:
 
 ```sh
+# from npm (recommended)
+dsh plugin --profile web add mydsh-dsh-side-tasks
+
+# or from a local checkout
 git clone https://github.com/uluckystar/dsh-client-ui-side-tasks
 dsh plugin --profile web add ./dsh-client-ui-side-tasks   # or your active profile
 # restart the profile for the bundle metadata to take effect
@@ -50,7 +54,7 @@ dsh plugin --profile web add ./dsh-client-ui-side-tasks   # or your active profi
 patch that mounts its inert host entry. That registration is required for DSH to
 discover and load the browser module; a plain dependency installation alone is
 not proof of activation. Restart the profile, then verify that the browser loaded
-`@deepseek-ai/dsh-client-ui-side-tasks/client.js` and the session header shows the
+`mydsh-dsh-side-tasks/client.js` and the session header shows the
 side-task action. Some DSH builds already include a side-task UI: remove the
 other registration before enabling a duplicate.
 

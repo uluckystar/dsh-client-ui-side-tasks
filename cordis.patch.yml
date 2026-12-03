@@ -2,4 +2,4 @@
 # Only install once; remove another side-task UI registration before enabling this package.
 - insert:
     - id: mydsh-side-tasks
-      name: "@deepseek-ai/dsh-client-ui-side-tasks"
+      name: "mydsh-dsh-side-tasks"

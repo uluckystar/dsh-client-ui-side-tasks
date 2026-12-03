@@ -4,7 +4,7 @@ import {basename,dirname,resolve,relative} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import {transform} from 'lightningcss'
 import {defineConfig} from 'tsdown'
-const id='@deepseek-ai/dsh-client-ui-side-tasks'
+const id='mydsh-dsh-side-tasks'
 const projectRoot=dirname(fileURLToPath(import.meta.url))
 const external=['react','react/jsx-runtime','@deepseek-ai/dsh-client-runtime/client']
 const cssPrefix='\0mydsh-css:'

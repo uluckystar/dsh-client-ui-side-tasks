@@ -1,6 +1,6 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-client-ui-side-tasks`.
- * @module @deepseek-ai/dsh-client-ui-side-tasks/invariant
+ * Package-owned invariant companion for `mydsh-dsh-side-tasks`.
+ * @module mydsh-dsh-side-tasks/invariant
  */
 import type { Context } from '@deepseek-ai/cordis';
 /** Cordis companion plugin name. */
